@@ -1,0 +1,8 @@
+Beyond Realms
+
+Idea, design and testing: Maor
+Code, textures, models, sounds and texts: made largely with generative AI (Claude by Anthropic), directed by Maor.
+
+Uses Immersive Portals 6.0.6 by qouteall and contributors, Apache License 2.0
+https://github.com/iPortalTeam/ImmersivePortalsMod
+Built for the Fabric Loader and the Fabric API.
