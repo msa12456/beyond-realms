@@ -32,7 +32,7 @@ All keys can be changed. The bar at the top of the screen shows the attacks of t
 1. Fabric Loader 0.16.10 or newer for Minecraft 1.21.1
 2. [Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api)
 3. [Immersive Portals](https://www.curseforge.com/minecraft/mc-mods/immersive-portals-mod) 6.0.6 for Fabric 1.21.1
-4. Beyond Realms, from the [Releases page](../../releases)
+4. Beyond Realms, from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/beyond-realms) or the [Releases page](../../releases)
 
 ## Good to know
 - **This is a beta. Back up your worlds.** Several powers destroy the land on purpose, and Hollow Void can erase the whole world.
